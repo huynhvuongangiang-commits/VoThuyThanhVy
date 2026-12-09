@@ -507,11 +507,11 @@
             </svg>
           </div>
 
-          <!-- GROUND SCENE: Ông già Noel, Người tuyết, Đống lửa & Các hộp quà như cũ -->
+          <!-- GROUND SCENE: Ông già Noel, Xe đạp Giáng Sinh, Đống lửa & Đống quà -->
           <div id="ground-scene-wrapper" class="w-full -mt-2 opacity-0 transition-opacity duration-700">
             <svg
               id="ground-illustration"
-              viewBox="0 0 480 156"
+              viewBox="0 0 480 158"
               class="w-full h-auto overflow-visible drop-shadow-[0_12px_24px_rgba(0,0,0,0.58)]"
               xmlns="http://www.w3.org/2000/svg"
             >
@@ -522,8 +522,8 @@
                   <stop offset="100%" stop-color="#85a8c7" />
                 </linearGradient>
                 <radialGradient id="fireGlowGrad" cx="50%" cy="55%" r="55%">
-                  <stop offset="0%" stop-color="#ffb838" stop-opacity="0.62" />
-                  <stop offset="62%" stop-color="#e86a17" stop-opacity="0.22" />
+                  <stop offset="0%" stop-color="#ffb838" stop-opacity="0.65" />
+                  <stop offset="62%" stop-color="#e86a17" stop-opacity="0.24" />
                   <stop offset="100%" stop-color="#e86a17" stop-opacity="0" />
                 </radialGradient>
                 <linearGradient id="pineBushGrad" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -532,8 +532,9 @@
                 </linearGradient>
               </defs>
 
+              <!-- Nền tuyết mặt đất -->
               <path
-                d="M 6 62 Q 120 44 240 52 T 474 60 L 474 146 L 6 146 Z"
+                d="M 6 62 Q 120 44 240 52 T 474 60 L 474 148 L 6 148 Z"
                 fill="url(#snowGroundGrad)"
               />
               <path
@@ -551,6 +552,7 @@
                 opacity="0.65"
               />
 
+              <!-- Bụi thông tuyết hai bên -->
               <g transform="translate(14, 62)">
                 <ellipse cx="14" cy="14" rx="14" ry="8" fill="url(#pineBushGrad)" />
                 <ellipse cx="26" cy="16" rx="11" ry="6.5" fill="url(#pineBushGrad)" />
@@ -562,10 +564,11 @@
                 <path d="M 10 11 Q 18 7 25 11" stroke="#eef7ff" stroke-width="2" stroke-linecap="round" fill="none" />
               </g>
 
+              <!-- Gốc cây thông -->
               <rect x="225" y="40" width="30" height="17" rx="3.5" fill="#5e3b22" stroke="#3c2413" stroke-width="1.2" />
 
-              <!-- Ông già Noel -->
-              <g transform="translate(52, 26)">
+              <!-- 1. ÔNG GIÀ NOEL BÊN TRÁI -->
+              <g transform="translate(42, 26)">
                 <ellipse cx="26" cy="70" rx="30" ry="7" fill="#6b8eb0" opacity="0.52" />
                 <rect x="10" y="53" width="12" height="15" rx="3" fill="#2b2623" />
                 <rect x="30" y="53" width="12" height="15" rx="3" fill="#2b2623" />
@@ -583,33 +586,51 @@
                 <circle cx="43" cy="5" r="4" fill="#f7f4eb" />
               </g>
 
-              <!-- Người tuyết -->
-              <g transform="translate(124, 52)">
-                <ellipse cx="18" cy="48" rx="20" ry="5.5" fill="#6b8eb0" opacity="0.48" />
-                <circle cx="18" cy="36" r="13" fill="#f4f9fe" stroke="#b5cfe6" stroke-width="1" />
-                <circle cx="18" cy="18" r="9.5" fill="#f7fbff" stroke="#b5cfe6" stroke-width="1" />
-                <rect x="9" y="7" width="18" height="2.5" rx="1" fill="#2f3742" />
-                <rect x="12" y="1" width="12" height="7" rx="1.5" fill="#2f3742" />
-                <path d="M 10 25 Q 18 28 26 25" stroke="#d94848" stroke-width="3.2" stroke-linecap="round" fill="none" />
-                <circle cx="15.5" cy="16.5" r="1.1" fill="#231f20" />
-                <circle cx="20.5" cy="16.5" r="1.1" fill="#231f20" />
-                <polygon points="18,18 24,19.5 18,21" fill="#f08c2b" />
-                <circle cx="18" cy="33" r="1.2" fill="#231f20" />
-                <circle cx="18" cy="39" r="1.2" fill="#231f20" />
+              <!-- 2. CHIẾC XE ĐẠP GIÁNG SINH (THAY THẾ VỊ TRÍ CẶP ĐÔI) -->
+              <g transform="translate(116, 46)">
+                <ellipse cx="38" cy="56" rx="40" ry="6.5" fill="#6b8eb0" opacity="0.48" />
+                <!-- Bánh sau -->
+                <circle cx="16" cy="40" r="13.5" fill="none" stroke="#26303d" stroke-width="2.6" />
+                <circle cx="16" cy="40" r="10.5" fill="none" stroke="#cbd5e1" stroke-width="0.7" stroke-dasharray="2 3" />
+                <circle cx="16" cy="40" r="2.2" fill="#e5b84b" />
+                <!-- Bánh trước -->
+                <circle cx="60" cy="40" r="13.5" fill="none" stroke="#26303d" stroke-width="2.6" />
+                <circle cx="60" cy="40" r="10.5" fill="none" stroke="#cbd5e1" stroke-width="0.7" stroke-dasharray="2 3" />
+                <circle cx="60" cy="40" r="2.2" fill="#e5b84b" />
+                <!-- Khung xe đạp đỏ giáng sinh -->
+                <path
+                  d="M 16 40 L 34 40 L 52 20 L 31 20 Z"
+                  fill="none"
+                  stroke="#d9383a"
+                  stroke-width="2.6"
+                  stroke-linejoin="round"
+                />
+                <path d="M 52 20 L 60 40" stroke="#d9383a" stroke-width="2.6" stroke-linecap="round" />
+                <path d="M 34 40 L 29 15" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" />
+                <!-- Yên xe da nâu -->
+                <path d="M 23 14 Q 29 12 35 14.5 Q 29 16.5 23 14 Z" fill="#6e4426" />
+                <!-- Tay lái & chuông vàng -->
+                <path d="M 48 13 L 52 20 L 57 17" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="52" cy="11.5" r="2.5" fill="#f5c451" />
+                <!-- Giỏ quà nhỏ phía trước xe đạp -->
+                <rect x="55" y="18" width="14" height="11" rx="2" fill="#dfa838" stroke="#8f6411" stroke-width="1" />
+                <line x1="62" y1="18" x2="62" y2="29" stroke="#c93b3b" stroke-width="1.6" />
+                <!-- Đèn nhỏ trước xe sáng ấm -->
+                <circle cx="67" cy="23" r="2.2" fill="#fff3b0" />
               </g>
 
-              <!-- Đống lửa -->
+              <!-- 3. ĐỐNG LỬA BẬP BÙNG -->
               <g transform="translate(240, 82)">
                 <ellipse cx="0" cy="-6" rx="56" ry="20" fill="url(#fireGlowGrad)" />
                 <rect x="-24" y="2" width="48" height="7.5" rx="3.7" transform="rotate(-15 0 5)" fill="#5c381e" />
                 <rect x="-24" y="2" width="48" height="7.5" rx="3.7" transform="rotate(15 0 5)" fill="#472a15" />
                 <g class="flame-anim">
                   <path
-                    d="M 0 -32 C -13 -16, -16 -2, -10 6 C -6 10, 6 10, 10 6 C 16 -2, 13 -16, 0 -32 Z"
+                    d="M 0 -34 C -14 -17, -17 -2, -10 6 C -6 10, 6 10, 10 6 C 17 -2, 14 -17, 0 -34 Z"
                     fill="#f5821f"
                   />
                   <path
-                    d="M 0 -21 C -7 -11, -8 -2, -4 4 C -2 7, 2 7, 4 4 C 8 -2, 7 -11, 0 -21 Z"
+                    d="M 0 -22 C -7 -11, -8 -2, -4 4 C -2 7, 2 7, 4 4 C 8 -2, 7 -11, 0 -22 Z"
                     fill="#ffe066"
                   />
                 </g>
@@ -618,25 +639,34 @@
                 <circle cx="5" cy="-37" r="1.2" fill="#fff3b0" opacity="0.75" />
               </g>
 
-              <!-- Các hộp quà -->
-              <g transform="translate(306, 46)">
-                <ellipse cx="52" cy="64" rx="58" ry="9" fill="#6b8eb0" opacity="0.52" />
-                <g transform="translate(0, 14)">
-                  <rect x="0" y="8" width="40" height="34" rx="4" fill="#c93b3b" stroke="#7d1d1d" stroke-width="1.2" />
-                  <rect x="-2" y="4" width="44" height="8" rx="2.5" fill="#de4b4b" stroke="#7d1d1d" stroke-width="1" />
-                  <rect x="17" y="4" width="6" height="38" fill="#f2c45a" />
-                  <path d="M 20 4 Q 10 -5 14 4 M 20 4 Q 30 -5 26 4" stroke="#f2c45a" stroke-width="2.4" fill="none" />
+              <!-- 4. ĐỐNG QUÀ BÊN PHẢI -->
+              <g transform="translate(302, 44)">
+                <ellipse cx="56" cy="66" rx="64" ry="9.5" fill="#6b8eb0" opacity="0.52" />
+                <!-- Hộp quà đỏ lớn -->
+                <g transform="translate(0, 16)">
+                  <rect x="0" y="8" width="42" height="36" rx="4" fill="#c93b3b" stroke="#7d1d1d" stroke-width="1.2" />
+                  <rect x="-2" y="4" width="46" height="8" rx="2.5" fill="#de4b4b" stroke="#7d1d1d" stroke-width="1" />
+                  <rect x="18" y="4" width="6" height="40" fill="#f2c45a" />
+                  <path d="M 21 4 Q 10 -6 14 4 M 21 4 Q 32 -6 28 4" stroke="#f2c45a" stroke-width="2.4" fill="none" />
                 </g>
-                <g transform="translate(44, 22)">
-                  <rect x="0" y="6" width="34" height="28" rx="4" fill="#3a96a8" stroke="#1f5c69" stroke-width="1.2" />
-                  <rect x="-2" y="3" width="38" height="7" rx="2" fill="#52b2c4" stroke="#1f5c69" stroke-width="1" />
-                  <rect x="14.5" y="3" width="5" height="31" fill="#f7df8d" />
-                  <path d="M 17 3 Q 9 -4 13 3 M 17 3 Q 25 -4 21 3" stroke="#f7df8d" stroke-width="2" fill="none" />
+                <!-- Hộp quà xanh ngọc -->
+                <g transform="translate(46, 24)">
+                  <rect x="0" y="6" width="36" height="30" rx="4" fill="#3a96a8" stroke="#1f5c69" stroke-width="1.2" />
+                  <rect x="-2" y="3" width="40" height="7" rx="2" fill="#52b2c4" stroke="#1f5c69" stroke-width="1" />
+                  <rect x="15.5" y="3" width="5" height="33" fill="#f7df8d" />
+                  <path d="M 18 3 Q 9 -4 13 3 M 18 3 Q 27 -4 23 3" stroke="#f7df8d" stroke-width="2" fill="none" />
                 </g>
-                <g transform="translate(24, 4)">
-                  <rect x="0" y="5" width="24" height="18" rx="3" fill="#dfa838" stroke="#8f6411" stroke-width="1" />
-                  <rect x="-1.5" y="2.5" width="27" height="5" rx="1.5" fill="#f2c65c" stroke="#8f6411" stroke-width="0.9" />
-                  <rect x="10" y="2.5" width="4" height="20.5" fill="#c93b3b" />
+                <!-- Hộp quà vàng trên cùng -->
+                <g transform="translate(26, 4)">
+                  <rect x="0" y="5" width="26" height="20" rx="3" fill="#dfa838" stroke="#8f6411" stroke-width="1" />
+                  <rect x="-1.5" y="2.5" width="29" height="5" rx="1.5" fill="#f2c65c" stroke="#8f6411" stroke-width="0.9" />
+                  <rect x="11" y="2.5" width="4" height="22.5" fill="#c93b3b" />
+                </g>
+                <!-- Hộp quà tím nhỏ bên phải -->
+                <g transform="translate(84, 34)">
+                  <rect x="0" y="5" width="24" height="20" rx="3" fill="#8b5cf6" stroke="#4c1d95" stroke-width="1" />
+                  <rect x="-1.5" y="2" width="27" height="5" rx="1.5" fill="#a78bfa" stroke="#4c1d95" stroke-width="0.9" />
+                  <rect x="10" y="2" width="4" height="23" fill="#fde047" />
                 </g>
               </g>
             </svg>
@@ -702,7 +732,7 @@
 
     <!-- =========================================================
          2. VINTAGE TORN-PAPER HANDWRITTEN LETTER MODAL
-         (Họa tiết váy công chúa hồng & bật lửa theo ảnh trên ở góc giữa bên phải)
+         (Họa tiết chiếc váy công chúa hồng treo móc & bật lửa theo ảnh 3 ở góc giữa bên phải)
          ========================================================= -->
     <div
       id="letter-modal"
@@ -743,7 +773,7 @@
             <line x1="280" y1="16" x2="280" y2="424" stroke="#9c7e54" stroke-width="0.8" stroke-dasharray="5 5" opacity="0.16" />
           </svg>
 
-          <!-- HỌA TIẾT VÁY CÔNG CHÚA HỒNG, GIÀY TREO & BẬT LỬA (THEO ẢNH ĐÍNH KÈM) Ở GÓC GIỮA BÊN PHẢI -->
+          <!-- HỌA TIẾT CHIẾC VÁY CÔNG CHÚA HỒNG TREO MÓC, GIÀY TREO & BẬT LỬA (THEO ẢNH 3) Ở GÓC GIỮA BÊN PHẢI -->
           <div
             class="pointer-events-none absolute right-1 sm:right-2.5 top-1/2 -translate-y-1/2 z-10 select-none"
             aria-hidden="true"
@@ -776,16 +806,15 @@
                 </linearGradient>
               </defs>
 
-              <!-- Móc treo váy bên trái -->
+              <!-- Móc treo váy -->
               <g stroke="#5e3e36" fill="none" stroke-linecap="round">
                 <circle cx="62" cy="14" r="3.5" stroke-width="1.3" />
                 <path d="M 62 17.5 C 62 23, 55 24, 34 32 L 90 32 C 69 24, 62 23, 62 17.5 Z" stroke-width="1.5" />
-                <!-- Dây mảnh treo thân váy -->
                 <line x1="51" y1="32" x2="51" y2="45" stroke-width="1.1" />
                 <line x1="73" y1="32" x2="73" y2="45" stroke-width="1.1" />
               </g>
 
-              <!-- Móc treo đôi giày bên phải -->
+              <!-- Móc treo đôi giày -->
               <g stroke="#5e3e36" fill="none" stroke-linecap="round">
                 <circle cx="114" cy="22" r="2.8" stroke-width="1.2" />
                 <path d="M 114 25 C 114 29, 108 30, 94 35 L 134 35 C 120 30, 114 29, 114 25 Z" stroke-width="1.3" />
@@ -793,7 +822,7 @@
                 <line x1="124" y1="35" x2="125" y2="52" stroke-width="1" />
               </g>
 
-              <!-- Đôi giày thể thao cổ cao treo bên phải (giống ảnh trên) -->
+              <!-- Đôi giày treo bên phải -->
               <g transform="translate(94, 52)">
                 <path
                   d="M 2 14 L 10 2 L 17 5 L 15 15 L 26 16 Q 29 19 25 22 L 2 22 Z"
@@ -813,17 +842,16 @@
                 </g>
               </g>
 
-              <!-- Thân váy cúp ngực hai dây mảnh -->
+              <!-- Thân váy cúp ngực hai dây -->
               <path
                 d="M 51 44 Q 62 48 73 44 L 69 84 L 55 84 Z"
                 fill="url(#pinkPrincessGown)"
                 stroke="#9e3752"
                 stroke-width="0.9"
               />
-              <!-- Đường xếp ly thân váy -->
               <path d="M 56 47 L 57 83 M 62 48 L 62 83 M 68 47 L 67 83" stroke="#ffd6e0" stroke-width="0.8" opacity="0.7" />
 
-              <!-- Tầng chân váy xòe rộng bồng bềnh (đặc trưng váy công chúa hồng) -->
+              <!-- Tầng chân váy xòe rộng bồng bềnh -->
               <path
                 d="M 55 84 L 69 84 C 96 102, 134 128, 138 158 C 140 170, 126 177, 112 178 C 94 185, 46 186, 26 179 C 12 176, 3 168, 6 156 C 12 126, 36 102, 55 84 Z"
                 fill="url(#pinkPrincessGown)"
@@ -831,7 +859,7 @@
                 stroke-width="1"
               />
 
-              <!-- Các dải voan xếp nếp & ánh sáng xòe từ eo xuống gấu váy -->
+              <!-- Các lớp voan xếp nếp xòe -->
               <path d="M 57 85 C 44 114, 24 142, 14 166" stroke="url(#pinkTulleHighlight)" stroke-width="5" fill="none" />
               <path d="M 60 85 C 52 118, 42 148, 36 176" stroke="url(#pinkTulleHighlight)" stroke-width="6.5" fill="none" />
               <path d="M 63 85 C 63 120, 63 152, 64 180" stroke="url(#pinkTulleHighlight)" stroke-width="7" fill="none" />
@@ -853,7 +881,7 @@
                 opacity="0.85"
               />
 
-              <!-- Vệt khói / ánh lửa bốc lên từ bật lửa chạm gấu váy -->
+              <!-- Vệt khói / ánh lửa bốc lên từ bật lửa -->
               <path
                 d="M 24 202 C 20 190, 26 182, 22 172"
                 stroke="#f5c69c"
@@ -863,11 +891,10 @@
                 opacity="0.72"
               />
 
-              <!-- Chiếc bật lửa ở góc dưới bên trái của cụm họa tiết (giống ảnh bìa) -->
+              <!-- Chiếc bật lửa ở góc dưới -->
               <g transform="translate(10, 200) rotate(-14)">
                 <rect x="4" y="6" width="18" height="28" rx="3" fill="url(#lighterShellGrad)" stroke="#2e3440" stroke-width="1" />
                 <rect x="6" y="1" width="14" height="5" rx="1.5" fill="#b8c1d1" stroke="#3c4352" stroke-width="0.8" />
-                <!-- Ngọn lửa bật lửa -->
                 <g class="flame-anim">
                   <path
                     d="M 13 -12 C 8 -5, 7 1, 13 4 C 19 1, 18 -5, 13 -12 Z"
